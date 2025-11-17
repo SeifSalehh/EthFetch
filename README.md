@@ -28,7 +28,7 @@ It fetches on-chain transaction data using public Ethereum APIs, saves them in a
 ## 📦 Installation & Setup
 
 ### **1. Clone the repo**
-```bash
+```
 git clone https://github.com/seifsalehh/EthFetch.git
 cd EthFetch
 2. Install backend dependencies
@@ -72,12 +72,14 @@ Export to CSV
 Support for multiple blockchains (BSC, Polygon, etc.)
 
 Deploy backend + frontend online
-
+```
 🤝 Contributing
 Pull requests are welcome.
 For major changes, open an issue to discuss what you’d like to modify.
 
 📬 Contact
 Seif Saleh
+
 💼 LinkedIn: https://www.linkedin.com/in/seifeldin-saleh-24a091287
+
 📧 Email: Seifeldin077@gmail.com
